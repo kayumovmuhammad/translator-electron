@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@source '@/app';
+@source '@/lib';
+
+*:focus {
+    outline: none;
+    
+}
+
+body {
+    background: #1F2129;
+    background: linear-gradient(120deg, rgba(31, 33, 41, 1) 0%, rgba(23, 25, 32, 1) 100%);
+}
